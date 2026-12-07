@@ -131,7 +131,7 @@ jobs:
 
       - uses: taiki-e/install-action@4cef1412cce204788f482e778a0b9187f9626a29 # v2.87.21
         with:
-          tool: cargo-nextest@0.9.146
+          tool: cargo-nextest@0.9.148
 
       # The slow tests (the `serial` disk-image group and tests/it/join.rs) run on a branch or a
       # pull request only when the change since its merge base with main touches the code they
